@@ -1,0 +1,16 @@
+// Cloudflare Workers config for the Native Resort & Camping public website.
+// A static site: Cloudflare serves dist/ directly (no Worker code runs).
+// Deploy: npm run cf:deploy (see CLOUDFLARE.md).
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "native-public",
+  // Sadevzlabs Cloudflare account (not the Chitral Bazaar one).
+  "account_id": "9e574458419fa87ec5580dea34f16000",
+  "compatibility_date": "2026-11-20",
+  "assets": {
+    "directory": "dist",
+    "html_handling": "auto-trailing-slash"
+  },
+  "workers_dev": true,
+  "preview_urls": false
+}
