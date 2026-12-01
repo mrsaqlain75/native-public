@@ -1,0 +1,38 @@
+---
+import Layout from "../layouts/Layout.astro";
+import PageHead from "../components/PageHead.astro";
+import images from "../data/images.json";
+import site from "../data/site.json";
+import { waLink } from "../lib/links";
+
+const links = [
+  { href: "/", label: "Home" },
+  { href: "/menu/", label: "Our menu" },
+  { href: "/gallery/", label: "Gallery" },
+  { href: "/contact/", label: "Contact and directions" },
+];
+---
+
+<Layout title="Page not found" noindex description="This page doesn't exist. Find your way back to Native Resort & Restaurant in Bumburet.">
+  <PageHead title="This path doesn't lead anywhere" image={images.pages.about} />
+
+  <section class="container-site py-16 md:py-24">
+    <p class="max-w-xl text-ink-soft">
+      The page you were looking for isn't here. It may have moved, or the link was mistyped.
+      Here's where you can go instead:
+    </p>
+    <ul class="mt-8 space-y-3">
+      {links.map((l) => (
+        <li>
+          <a href={l.href} class="text-sm font-semibold text-clay underline decoration-2 underline-offset-4 hover:text-clay-deep">
+            {l.label}
+          </a>
+        </li>
+      ))}
+    </ul>
+    <p class="mt-10 text-sm text-ink-soft">
+      Need us quickly?{" "}
+      <a href={waLink(site.whatsappNumber, "Hi Native, I have a question.")} class="font-semibold text-clay underline decoration-2 underline-offset-4 hover:text-clay-deep">WhatsApp {site.phoneDisplay}</a>
+    </p>
+  </section>
+</Layout>

@@ -4,22 +4,22 @@
     {
       "name": "Beef karahi",
       "description": "Slow-cooked on the fire, dark with tomato and finished with shredded ginger, green chilli and coriander. Serves two to three with bread.",
-      "img": "/beef-karahi.jpg"
+      "img": "/beef-karahi.webp"
     },
     {
       "name": "Chicken karahi",
       "description": "Cooked on the bone, low and slow, until the gravy clings to the meat. The pot most tables order for dinner.",
-      "img": "/chicken-karahi.jpg"
+      "img": "/chicken-karahi.webp"
     },
     {
       "name": "Zinger burger",
       "description": "A crispy fried chicken fillet with lettuce and mayo in a soft toasted bun, ketchup on the plate.",
-      "img": "/zinger-burger.jpg"
+      "img": "/zinger-burger.webp"
     },
     {
       "name": "Pizza",
       "description": "Hand-stretched dough with tomato, mozzarella and pepperoni, baked until the edges blister. Basil on top.",
-      "img": "/pizza.jpg"
+      "img": "/pizza.webp"
     }
   ],
   "categories": [
@@ -29,17 +29,17 @@
         {
           "name": "Beef karahi",
           "description": "Slow-cooked on the fire, dark with tomato and finished with shredded ginger, green chilli and coriander. Serves two to three with bread.",
-          "img": "/beef-karahi.jpg"
+          "img": "/beef-karahi.webp"
         },
         {
           "name": "Chicken karahi",
           "description": "Cooked on the bone, low and slow, until the gravy clings to the meat. Serves two to three with bread.",
-          "img": "/chicken-karahi.jpg"
+          "img": "/chicken-karahi.webp"
         },
         {
           "name": "Fried fish",
           "description": "Crisp-fried fillets from our own ponds, served with lemon and parsley. Available while the day's catch lasts.",
-          "img": "/fish.jpg"
+          "img": "/fish.webp"
         }
       ]
     },
@@ -49,22 +49,22 @@
         {
           "name": "Zinger burger",
           "description": "A crispy fried chicken fillet with lettuce and mayo in a soft toasted bun, ketchup on the plate.",
-          "img": "/zinger-burger.jpg"
+          "img": "/zinger-burger.webp"
         },
         {
           "name": "Pizza",
           "description": "Hand-stretched dough with tomato, mozzarella and pepperoni, baked until the edges blister. Basil on top.",
-          "img": "/pizza.jpg"
+          "img": "/pizza.webp"
         },
         {
           "name": "Shawarma",
           "description": "Grilled chicken rolled in soft flatbread with cabbage and a side of ketchup, cut in half to share.",
-          "img": "/shawarma.jpg"
+          "img": "/shawarma.webp"
         },
         {
           "name": "French fries",
           "description": "Golden and crisp, served with ketchup. Good beside everything.",
-          "img": "/french-fries.jpg"
+          "img": "/french-fries.webp"
         }
       ]
     },
@@ -74,7 +74,7 @@
         {
           "name": "Doodh patti",
           "description": "Boiled slow with fresh milk until it turns caramel, poured steaming in two small cups. The way every gathering here starts.",
-          "img": "/tea.jpg"
+          "img": "/tea.webp"
         }
       ]
     }

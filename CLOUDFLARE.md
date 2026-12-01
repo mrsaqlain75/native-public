@@ -1,6 +1,6 @@
 # Hosting on Cloudflare
 
-Live: https://native-public.sadevzlabs.workers.dev
+Live: https://nativeresortkalash.com (workers.dev is switched off)
 Account: Sadevzlabs@gmail.com's Cloudflare account (`9e574458…`, pinned in `wrangler.jsonc`).
 
 A static Astro site: Cloudflare serves `dist/` directly (free, unlimited, no

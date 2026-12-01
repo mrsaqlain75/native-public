@@ -6,33 +6,11 @@ import menu from "../data/menu.json";
 import images from "../data/images.json";
 import faqs from "../data/faqs.json";
 import { waLink } from "../lib/links";
+import { businessSchema, websiteSchema } from "../lib/schema";
 
 const schema = [
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    name: site.name,
-    url: Astro.site?.href,
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Restaurant",
-    name: site.name,
-    description: site.tagline,
-    telephone: site.phoneHref,
-    email: site.email,
-    servesCuisine: ["Pakistani", "Barbecue", "Mountain"],
-    acceptsReservations: "True",
-    address: { "@type": "PostalAddress", streetAddress: site.address },
-    openingHoursSpecification: [
-      {
-        "@type": "OpeningHoursSpecification",
-        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-        opens: "00:00",
-        closes: "23:59",
-      },
-    ],
-  },
+  websiteSchema(),
+  businessSchema(),
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -45,7 +23,12 @@ const schema = [
 ];
 ---
 
-<Layout title={site.name} description={site.tagline} image={images.home.hero.src} schema={schema}>
+<Layout
+  title={site.name}
+  fullTitle="Native Resort & Restaurant · Food & Camping in Bumburet, Kalash Valley"
+  description={site.description}
+  schema={schema}
+>
   <!-- Hero: full-screen photo, nav sits over it. Left-aligned, no badge, one primary CTA. -->
   <section class="relative flex min-h-svh flex-col justify-end text-bone">
     <img

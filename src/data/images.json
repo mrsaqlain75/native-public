@@ -2,15 +2,15 @@
   "note": "All photos on the site are the business's own. Keep the alt text honest as new photography is added.",
   "home": {
     "hero": {
-      "src": "/hero.png",
+      "src": "/hero.webp",
       "alt": "Tents pitched on the lawn in front of the wooden restaurant, under the mountain"
     },
     "kitchen": {
-      "src": "/about-1.png",
+      "src": "/about-1.webp",
       "alt": "The wooden dining building in summer, with a stone path through flower beds"
     },
     "spread": {
-      "src": "/about-2.png",
+      "src": "/about-2.webp",
       "alt": "The green lawn beside the cabin, with the mountain rising behind it"
     },
     "campingBand": {
@@ -18,50 +18,50 @@
       "alt": "A path through tall pine trees in soft light"
     },
     "fishFarm": {
-      "src": "/fish.jpg",
+      "src": "/fish.webp",
       "alt": "Fish from our ponds, fried crisp and served with lemon and parsley"
     }
   },
   "pages": {
     "menu": {
-      "src": "/menu.png",
+      "src": "/menu.webp",
       "alt": "Guests at the long wooden table in the dining room while tea is poured"
     },
     "camping": {
-      "src": "/about-1.png",
+      "src": "/about-1.webp",
       "alt": "The wooden dining building in summer, with a stone path through flower beds"
     },
     "about": {
-      "src": "/about-1.png",
+      "src": "/about-1.webp",
       "alt": "The wooden dining building in summer, with a stone path through flower beds"
     }
   },
   "galleryStrip": [
     {
-      "src": "/menu.png",
+      "src": "/menu.webp",
       "alt": "Guests at the long wooden table in the dining room",
       "aspect": "aspect-[4/5]"
     },
     {
-      "src": "/about-2.png",
+      "src": "/about-2.webp",
       "alt": "The green lawn beside the cabin, with the mountain rising behind it",
       "aspect": "aspect-square"
     },
     {
-      "src": "/hero.png",
+      "src": "/hero.webp",
       "alt": "Tents pitched on the lawn in front of the wooden restaurant",
       "aspect": "aspect-[4/5]"
     },
     {
-      "src": "/about-1.png",
+      "src": "/about-1.webp",
       "alt": "The wooden dining building in summer, with flower beds along the path",
       "aspect": "aspect-square"
     }
   ],
   "galleryPage": [
-    { "src": "/about-1.png", "alt": "The wooden dining building in summer, with flower beds along the path", "caption": "The building, in summer" },
-    { "src": "/hero.png", "alt": "Tents pitched on the lawn in front of the wooden restaurant, under the mountain", "caption": "Tents on the lawn, the kitchen behind" },
-    { "src": "/about-2.png", "alt": "The green lawn beside the cabin, with the mountain rising behind it", "caption": "The lawn and the mountain" },
-    { "src": "/menu.png", "alt": "Guests at the long wooden table in the dining room", "caption": "Dinner in the wooden room" }
+    { "src": "/about-1.webp", "alt": "The wooden dining building in summer, with flower beds along the path", "caption": "The building, in summer" },
+    { "src": "/hero.webp", "alt": "Tents pitched on the lawn in front of the wooden restaurant, under the mountain", "caption": "Tents on the lawn, the kitchen behind" },
+    { "src": "/about-2.webp", "alt": "The green lawn beside the cabin, with the mountain rising behind it", "caption": "The lawn and the mountain" },
+    { "src": "/menu.webp", "alt": "Guests at the long wooden table in the dining room", "caption": "Dinner in the wooden room" }
   ]
 }

@@ -1,15 +1,26 @@
 {
   "name": "Native Resort & Restaurant",
   "shortName": "Native",
-  "tagline": "A restaurant at the heart of Bumburate.",
+  "tagline": "A restaurant at the heart of Bumburet.",
+  "description": "Wood-fire karahi, trout from our own fish farm, tandoor bread and a meadow of tents in Bumburet, Kalash Valley (Chitral). Open 24 hours, all year.",
   "phoneDisplay": "+92 345 0004440",
   "phoneHref": "+923450004440",
   "whatsappNumber": "923450004440",
   "email": "native.resort@gmail.com",
-  "address": "Broon Bumburate",
-  "mapsQuery": "Native Restaurant and Resort, Bumburate",
+  "address": "Broon, Bumburet Valley, Chitral",
+  "fullAddress": "Broon, Bumburet Valley, Kalash Valleys, District Chitral (Lower), Khyber Pakhtunkhwa, Pakistan",
+  "postalAddress": {
+    "streetAddress": "Broon",
+    "addressLocality": "Bumburet Valley, Kalash Valleys",
+    "addressRegion": "Khyber Pakhtunkhwa",
+    "addressCountry": "PK"
+  },
+  "mapsQuery": "Native Restaurant and Resort, Bumburet",
   "hours": [
-    { "days": "Restaurant and Resort", "time": "Open 24 hours, 7 days a week" }
+    {
+      "days": "Restaurant and Resort",
+      "time": "Open 24 hours, 7 days a week"
+    }
   ],
   "socials": {
     "instagram": "",

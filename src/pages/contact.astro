@@ -6,21 +6,12 @@ import site from "../data/site.json";
 import faqs from "../data/faqs.json";
 import images from "../data/images.json";
 import { waLink } from "../lib/links";
+import { businessSchema } from "../lib/schema";
 
 const description = "Find Native: phone, WhatsApp, email, opening hours, directions and a map. WhatsApp gets the fastest reply during opening hours.";
 
 const schema = [
-  {
-    "@context": "https://schema.org",
-    "@type": "Restaurant",
-    name: site.name,
-    description,
-    telephone: site.phoneHref,
-    email: site.email,
-    servesCuisine: ["Pakistani", "Barbecue", "Mountain"],
-    acceptsReservations: "True",
-    address: { "@type": "PostalAddress", streetAddress: site.address },
-  },
+  businessSchema(),
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",

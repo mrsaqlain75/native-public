@@ -2,5 +2,3 @@ User-agent: *
 Allow: /
 
 Sitemap: https://nativeresortkalash.com/sitemap-index.xml
-
-<!-- TODO: keep this URL in sync with `site` in astro.config.mjs -->
