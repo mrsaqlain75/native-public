@@ -1,0 +1,2 @@
+# Common sitemap address -> the one Astro generates.
+/sitemap.xml /sitemap-index.xml 301
