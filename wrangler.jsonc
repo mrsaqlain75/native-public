@@ -11,6 +11,12 @@
     "directory": "dist",
     "html_handling": "auto-trailing-slash"
   },
+  // Custom domains (zone nativeresortkalash.com is on this account).
+  // www redirects to the bare domain via a Cloudflare Redirect Rule.
+  "routes": [
+    { "pattern": "nativeresortkalash.com", "custom_domain": true },
+    { "pattern": "www.nativeresortkalash.com", "custom_domain": true }
+  ],
   "workers_dev": true,
   "preview_urls": false
 }

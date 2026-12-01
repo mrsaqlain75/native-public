@@ -20,7 +20,7 @@ const {
   schema = [],
 } = Astro.props;
 
-const canonical = Astro.site ? new URL(Astro.pathname, Astro.site).href : undefined;
+const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined;
 const fullTitle = title === site.name ? title : `${title} · ${site.name}`;
 ---
 

@@ -1,6 +1,6 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://native-public.sadevzlabs.workers.dev/sitemap-index.xml
+Sitemap: https://nativeresortkalash.com/sitemap-index.xml
 
 <!-- TODO: keep this URL in sync with `site` in astro.config.mjs -->
